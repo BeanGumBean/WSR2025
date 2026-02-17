@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MOBILETRAIN4.MyPages.EventPage" NavigationPage.HasBackButton="False">
+
+    <NavigationPage.TitleView>
+        <StackLayout Orientation="Horizontal" Spacing="10" HorizontalOptions="Center">
+            <Button Text="Новости" BackgroundColor="Yellow" x:Name="BtnNews" Clicked="BtnNews_Clicked"></Button>
+            <Button Text="События" BackgroundColor="Red"></Button>
+        </StackLayout>
+    </NavigationPage.TitleView>
+    
+    <ContentPage.Content>
+        <Grid>
+            <StackLayout Spacing="10">
+                <Button Text="/\" BackgroundColor="Transparent" x:Name="BtnUp" HeightRequest="20" Clicked="BtnUp_Clicked"></Button>
+                <ListView x:Name="LWEvents" RowHeight="200" BackgroundColor="Orange">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <ViewCell>
+                                <ViewCell.View>
+                                    <Grid>
+                                        <Button Text="*" FontSize="20" TextColor="Gray" x:Name="BtnStar" Clicked="BtnStar_Clicked"></Button>
+                                        <StackLayout Spacing="10">
+                                            <Label Text="{Binding Name}"></Label>
+                                            <Label Text="{Binding }"></Label>
+                                        </StackLayout>
+                                    </Grid>
+                                </ViewCell.View>
+                            </ViewCell>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <Button Text="\/" x:Name="BtnDown" BackgroundColor="Transparent" HeightRequest="20" Clicked="BtnDown_Clicked"></Button>
+            </StackLayout>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

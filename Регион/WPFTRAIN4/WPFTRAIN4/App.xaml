@@ -1,0 +1,20 @@
+﻿<Application x:Class="WPFTRAIN4.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:WPFTRAIN4"
+             StartupUri="MyWindows/MainWindow.xaml">
+    <Application.Resources>
+        <Style TargetType="Line">
+            <Setter Property="Stroke" Value="Black"></Setter>
+            <Setter Property="StrokeThickness" Value="2"></Setter>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"></Setter>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Width" Value="100"></Setter>
+            <Setter Property="Height" Value="50"></Setter>
+            <Setter Property="Background" Value="LightGreen"></Setter>
+        </Style>
+    </Application.Resources>
+</Application>

@@ -1,0 +1,6 @@
+@APIDBTRAIN4_HostAddress = http://localhost:5131
+
+GET {{APIDBTRAIN4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,12 @@
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\bin\Debug\DBLib.dll.config
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\bin\Debug\DBLib.dll
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\bin\Debug\DBLib.pdb
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\bin\Debug\EntityFramework.dll
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\bin\Debug\EntityFramework.xml
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\obj\Debug\DBLib.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\obj\Debug\DBLib.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\obj\Debug\DBLib.csproj.Up2Date
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\obj\Debug\DBLib.dll
+C:\Users\Пользователь\source\repos\MOBILETRAIN4\DBLib\obj\Debug\DBLib.pdb

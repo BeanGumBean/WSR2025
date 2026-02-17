@@ -1,0 +1,341 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Train4Model" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Author">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Position" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="CommentOfDocument" Relationship="Self.FK_CommentOfDocument_Author" FromRole="Author" ToRole="CommentOfDocument" />
+  </EntityType>
+  <EntityType Name="Cabinet">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Worker" Relationship="Self.FK_Worker_Cabinet" FromRole="Cabinet" ToRole="Worker" />
+  </EntityType>
+  <EntityType Name="CommentOfDocument">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Document_Id" Type="Int32" Nullable="false" />
+    <Property Name="Text" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Created" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Updated" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="AuthortId" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Author" Relationship="Self.FK_CommentOfDocument_Author" FromRole="CommentOfDocument" ToRole="Author" />
+    <NavigationProperty Name="Documents" Relationship="Self.FK_CommentOfDocument_Documents" FromRole="CommentOfDocument" ToRole="Documents" />
+  </EntityType>
+  <EntityType Name="Division">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Subdivision" Relationship="Self.FK_Subdivision_Division" FromRole="Division" ToRole="Subdivision" />
+  </EntityType>
+  <EntityType Name="Documents">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Created" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Updated" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Category" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Has_Comments" Type="Boolean" />
+    <NavigationProperty Name="CommentOfDocument" Relationship="Self.FK_CommentOfDocument_Documents" FromRole="Documents" ToRole="CommentOfDocument" />
+  </EntityType>
+  <EntityType Name="Event">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="TypeOfEventId" Type="Int32" Nullable="false" />
+    <Property Name="StatusOfEventId" Type="Int32" Nullable="false" />
+    <Property Name="MainWorker" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="DateOfStart" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="DateOfEnd" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="WorkerId" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="StatusOfEvent" Relationship="Self.FK_Event_StatusOfEvent" FromRole="Event" ToRole="StatusOfEvent" />
+    <NavigationProperty Name="TypeOfEvent" Relationship="Self.FK_Event_TypeOfEvent" FromRole="Event" ToRole="TypeOfEvent" />
+    <NavigationProperty Name="Worker" Relationship="Self.FK_Event_Worker" FromRole="Event" ToRole="Worker" />
+  </EntityType>
+  <EntityType Name="Material">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Date_Created" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Updated" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Status" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Type" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Area" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Author" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="News">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="PlusReaction" Type="Int32" Nullable="false" />
+    <Property Name="MinusReaction" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Post">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Worker" Relationship="Self.FK_Worker_Post" FromRole="Post" ToRole="Worker" />
+  </EntityType>
+  <EntityType Name="Resume">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CandidatName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Expirience" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Education" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Skills" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="StatusOfEvent">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Event" Relationship="Self.FK_Event_StatusOfEvent" FromRole="StatusOfEvent" ToRole="Event" />
+  </EntityType>
+  <EntityType Name="Subdivision">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="DivisionId" Type="Int32" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="MainWorker" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Division" Relationship="Self.FK_Subdivision_Division" FromRole="Subdivision" ToRole="Division" />
+    <NavigationProperty Name="Worker" Relationship="Self.FK_Worker_Subdivision" FromRole="Subdivision" ToRole="Worker" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="TypeOfEvent">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Event" Relationship="Self.FK_Event_TypeOfEvent" FromRole="TypeOfEvent" ToRole="Event" />
+  </EntityType>
+  <EntityType Name="Worker">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FirstName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MiddleName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Email" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Password" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Phone" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="DateOfBirth" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="PostId" Type="Int32" Nullable="false" />
+    <Property Name="SubdivisionId" Type="Int32" Nullable="false" />
+    <Property Name="CabinetId" Type="Int32" Nullable="false" />
+    <Property Name="Fired" Type="Boolean" />
+    <NavigationProperty Name="Cabinet" Relationship="Self.FK_Worker_Cabinet" FromRole="Worker" ToRole="Cabinet" />
+    <NavigationProperty Name="Event" Relationship="Self.FK_Event_Worker" FromRole="Worker" ToRole="Event" />
+    <NavigationProperty Name="Post" Relationship="Self.FK_Worker_Post" FromRole="Worker" ToRole="Post" />
+    <NavigationProperty Name="Subdivision" Relationship="Self.FK_Worker_Subdivision" FromRole="Worker" ToRole="Subdivision" />
+  </EntityType>
+  <EntityType Name="WorkingCalendar">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int64" Nullable="false" />
+    <Property Name="ExceptionDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="IsWorkingDay" Type="Boolean" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_CommentOfDocument_Author">
+    <End Role="Author" Type="Self.Author" Multiplicity="1" />
+    <End Role="CommentOfDocument" Type="Self.CommentOfDocument" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Author">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="CommentOfDocument">
+        <PropertyRef Name="AuthortId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Worker_Cabinet">
+    <End Role="Cabinet" Type="Self.Cabinet" Multiplicity="1" />
+    <End Role="Worker" Type="Self.Worker" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cabinet">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Worker">
+        <PropertyRef Name="CabinetId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CommentOfDocument_Documents">
+    <End Role="Documents" Type="Self.Documents" Multiplicity="1" />
+    <End Role="CommentOfDocument" Type="Self.CommentOfDocument" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Documents">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="CommentOfDocument">
+        <PropertyRef Name="Document_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Subdivision_Division">
+    <End Role="Division" Type="Self.Division" Multiplicity="1" />
+    <End Role="Subdivision" Type="Self.Subdivision" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Division">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Subdivision">
+        <PropertyRef Name="DivisionId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Event_StatusOfEvent">
+    <End Role="StatusOfEvent" Type="Self.StatusOfEvent" Multiplicity="1" />
+    <End Role="Event" Type="Self.Event" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="StatusOfEvent">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Event">
+        <PropertyRef Name="StatusOfEventId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Event_TypeOfEvent">
+    <End Role="TypeOfEvent" Type="Self.TypeOfEvent" Multiplicity="1" />
+    <End Role="Event" Type="Self.Event" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TypeOfEvent">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Event">
+        <PropertyRef Name="TypeOfEventId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Event_Worker">
+    <End Role="Worker" Type="Self.Worker" Multiplicity="1" />
+    <End Role="Event" Type="Self.Event" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Worker">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Event">
+        <PropertyRef Name="WorkerId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Worker_Post">
+    <End Role="Post" Type="Self.Post" Multiplicity="1" />
+    <End Role="Worker" Type="Self.Worker" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Post">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Worker">
+        <PropertyRef Name="PostId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Worker_Subdivision">
+    <End Role="Subdivision" Type="Self.Subdivision" Multiplicity="1" />
+    <End Role="Worker" Type="Self.Worker" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Subdivision">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Worker">
+        <PropertyRef Name="SubdivisionId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Train4Entities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Author" EntityType="Self.Author" />
+    <EntitySet Name="Cabinet" EntityType="Self.Cabinet" />
+    <EntitySet Name="CommentOfDocument" EntityType="Self.CommentOfDocument" />
+    <EntitySet Name="Division" EntityType="Self.Division" />
+    <EntitySet Name="Documents" EntityType="Self.Documents" />
+    <EntitySet Name="Event" EntityType="Self.Event" />
+    <EntitySet Name="Material" EntityType="Self.Material" />
+    <EntitySet Name="News" EntityType="Self.News" />
+    <EntitySet Name="Post" EntityType="Self.Post" />
+    <EntitySet Name="Resume" EntityType="Self.Resume" />
+    <EntitySet Name="StatusOfEvent" EntityType="Self.StatusOfEvent" />
+    <EntitySet Name="Subdivision" EntityType="Self.Subdivision" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="TypeOfEvent" EntityType="Self.TypeOfEvent" />
+    <EntitySet Name="Worker" EntityType="Self.Worker" />
+    <EntitySet Name="WorkingCalendar" EntityType="Self.WorkingCalendar" />
+    <AssociationSet Name="FK_CommentOfDocument_Author" Association="Self.FK_CommentOfDocument_Author">
+      <End Role="Author" EntitySet="Author" />
+      <End Role="CommentOfDocument" EntitySet="CommentOfDocument" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Worker_Cabinet" Association="Self.FK_Worker_Cabinet">
+      <End Role="Cabinet" EntitySet="Cabinet" />
+      <End Role="Worker" EntitySet="Worker" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CommentOfDocument_Documents" Association="Self.FK_CommentOfDocument_Documents">
+      <End Role="Documents" EntitySet="Documents" />
+      <End Role="CommentOfDocument" EntitySet="CommentOfDocument" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Subdivision_Division" Association="Self.FK_Subdivision_Division">
+      <End Role="Division" EntitySet="Division" />
+      <End Role="Subdivision" EntitySet="Subdivision" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Event_StatusOfEvent" Association="Self.FK_Event_StatusOfEvent">
+      <End Role="StatusOfEvent" EntitySet="StatusOfEvent" />
+      <End Role="Event" EntitySet="Event" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Event_TypeOfEvent" Association="Self.FK_Event_TypeOfEvent">
+      <End Role="TypeOfEvent" EntitySet="TypeOfEvent" />
+      <End Role="Event" EntitySet="Event" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Event_Worker" Association="Self.FK_Event_Worker">
+      <End Role="Worker" EntitySet="Worker" />
+      <End Role="Event" EntitySet="Event" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Worker_Post" Association="Self.FK_Worker_Post">
+      <End Role="Post" EntitySet="Post" />
+      <End Role="Worker" EntitySet="Worker" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Worker_Subdivision" Association="Self.FK_Worker_Subdivision">
+      <End Role="Subdivision" EntitySet="Subdivision" />
+      <End Role="Worker" EntitySet="Worker" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

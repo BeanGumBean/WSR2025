@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.Android\\MOBILETRAIN4.Android.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\DBLib\\DBLib.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\DBLib\\DBLib.csproj",
+        "projectName": "DBLib",
+        "projectPath": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\DBLib\\DBLib.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.Android\\MOBILETRAIN4.Android.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.Android\\MOBILETRAIN4.Android.csproj",
+        "projectName": "MOBILETRAIN4.Android",
+        "projectPath": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.Android\\MOBILETRAIN4.Android.csproj",
+        "packagesPath": "C:\\Users\\Николай\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.Android\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Николай\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "monoandroid13.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Users\\Николай\\.nuget\\packages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "monoandroid13.0": {
+            "projectReferences": {
+              "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.csproj": {
+                "projectPath": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.csproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "monoandroid13.0": {
+          "dependencies": {
+            "EntityFramework": {
+              "target": "Package",
+              "version": "[6.5.1, )"
+            },
+            "Xamarin.Essentials": {
+              "target": "Package",
+              "version": "[1.7.0, )"
+            },
+            "Xamarin.Forms": {
+              "target": "Package",
+              "version": "[5.0.0.2196, )"
+            }
+          }
+        }
+      }
+    },
+    "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.csproj",
+        "projectName": "MOBILETRAIN4",
+        "projectPath": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4.csproj",
+        "packagesPath": "C:\\Users\\Николай\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\MOBILETRAIN4\\MOBILETRAIN4\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Николай\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "C:\\Users\\Николай\\.nuget\\packages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.0": {
+            "targetAlias": "netstandard2.0",
+            "projectReferences": {
+              "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\DBLib\\DBLib.csproj": {
+                "projectPath": "C:\\Users\\Николай\\source\\repos\\MOBILETRAIN4\\DBLib\\DBLib.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "netstandard2.0": {
+          "targetAlias": "netstandard2.0",
+          "dependencies": {
+            "EntityFramework": {
+              "target": "Package",
+              "version": "[6.5.1, )"
+            },
+            "NETStandard.Library": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.0.3, )",
+              "autoReferenced": true
+            },
+            "Xamarin.Essentials": {
+              "target": "Package",
+              "version": "[1.7.0, )"
+            },
+            "Xamarin.Forms": {
+              "target": "Package",
+              "version": "[5.0.0.2196, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

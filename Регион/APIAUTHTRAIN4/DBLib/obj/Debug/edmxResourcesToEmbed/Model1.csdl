@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Train4Model" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Author">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Position" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="CommentOfDocument" Relationship="Self.FK_CommentOfDocument_Author" FromRole="Author" ToRole="CommentOfDocument" />
+  </EntityType>
+  <EntityType Name="CommentOfDocument">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Document_Id" Type="Int32" Nullable="false" />
+    <Property Name="Text" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Created" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Updated" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="AuthortId" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Author" Relationship="Self.FK_CommentOfDocument_Author" FromRole="CommentOfDocument" ToRole="Author" />
+    <NavigationProperty Name="Documents" Relationship="Self.FK_CommentOfDocument_Documents" FromRole="CommentOfDocument" ToRole="Documents" />
+  </EntityType>
+  <EntityType Name="Documents">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Created" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Date_Updated" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Category" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Has_Comments" Type="Boolean" />
+    <NavigationProperty Name="CommentOfDocument" Relationship="Self.FK_CommentOfDocument_Documents" FromRole="Documents" ToRole="CommentOfDocument" />
+  </EntityType>
+  <EntityType Name="Worker">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FirstName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MiddleName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Email" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Password" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Phone" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="DateOfBirth" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="PostId" Type="Int32" Nullable="false" />
+    <Property Name="SubdivisionId" Type="Int32" Nullable="false" />
+    <Property Name="CabinetId" Type="Int32" Nullable="false" />
+    <Property Name="Fired" Type="Boolean" />
+  </EntityType>
+  <Association Name="FK_CommentOfDocument_Author">
+    <End Role="Author" Type="Self.Author" Multiplicity="1" />
+    <End Role="CommentOfDocument" Type="Self.CommentOfDocument" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Author">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="CommentOfDocument">
+        <PropertyRef Name="AuthortId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CommentOfDocument_Documents">
+    <End Role="Documents" Type="Self.Documents" Multiplicity="1" />
+    <End Role="CommentOfDocument" Type="Self.CommentOfDocument" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Documents">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="CommentOfDocument">
+        <PropertyRef Name="Document_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Train4Entities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Author" EntityType="Self.Author" />
+    <EntitySet Name="CommentOfDocument" EntityType="Self.CommentOfDocument" />
+    <EntitySet Name="Documents" EntityType="Self.Documents" />
+    <EntitySet Name="Worker" EntityType="Self.Worker" />
+    <AssociationSet Name="FK_CommentOfDocument_Author" Association="Self.FK_CommentOfDocument_Author">
+      <End Role="Author" EntitySet="Author" />
+      <End Role="CommentOfDocument" EntitySet="CommentOfDocument" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CommentOfDocument_Documents" Association="Self.FK_CommentOfDocument_Documents">
+      <End Role="Documents" EntitySet="Documents" />
+      <End Role="CommentOfDocument" EntitySet="CommentOfDocument" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

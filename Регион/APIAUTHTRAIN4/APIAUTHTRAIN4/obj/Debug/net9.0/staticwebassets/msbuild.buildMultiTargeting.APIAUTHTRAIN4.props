@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\APIAUTHTRAIN4.props" />
+</Project>

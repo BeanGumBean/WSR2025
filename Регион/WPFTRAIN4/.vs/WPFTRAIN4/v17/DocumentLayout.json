@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|c:\\users\\\u043D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\wpftrain4\\wpftrain4\\mywindows\\workerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|solutionrelative:wpftrain4\\mywindows\\workerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\wpftrain4\\mywindows\\workerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|solutionrelative:wpftrain4\\mywindows\\workerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\wpftrain4\\manager\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|solutionrelative:wpftrain4\\manager\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\wpftrain4\\mypages\\workerpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|solutionrelative:wpftrain4\\mypages\\workerpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\wpftrain4\\mypages\\workerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|solutionrelative:wpftrain4\\mypages\\workerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\wpftrain4\\mypages\\structurepage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|solutionrelative:wpftrain4\\mypages\\structurepage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\wpftrain4\\mypages\\structurepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8E820758-81C9-46DD-AC3E-39ABEEC3E4C9}|WPFTRAIN4\\WPFTRAIN4.csproj|solutionrelative:wpftrain4\\mypages\\structurepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyWindows\\WorkerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPFTRAIN4\\MyWindows\\WorkerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyWindows\\WorkerWindow.xaml.cs",
+              "RelativeToolTip": "WPFTRAIN4\\MyWindows\\WorkerWindow.xaml.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAawFUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:51:48.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorkerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyWindows\\WorkerWindow.xaml",
+              "RelativeDocumentMoniker": "WPFTRAIN4\\MyWindows\\WorkerWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyWindows\\WorkerWindow.xaml",
+              "RelativeToolTip": "WPFTRAIN4\\MyWindows\\WorkerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-08T19:16:35.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkerPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\WorkerPage.xaml.cs",
+              "RelativeDocumentMoniker": "WPFTRAIN4\\MyPages\\WorkerPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\WorkerPage.xaml.cs",
+              "RelativeToolTip": "WPFTRAIN4\\MyPages\\WorkerPage.xaml.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAswHwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:02:54.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StructurePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\StructurePage.xaml.cs",
+              "RelativeDocumentMoniker": "WPFTRAIN4\\MyPages\\StructurePage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\StructurePage.xaml.cs",
+              "RelativeToolTip": "WPFTRAIN4\\MyPages\\StructurePage.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:27:17.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkerPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\WorkerPage.xaml",
+              "RelativeDocumentMoniker": "WPFTRAIN4\\MyPages\\WorkerPage.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\WorkerPage.xaml",
+              "RelativeToolTip": "WPFTRAIN4\\MyPages\\WorkerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-30T12:26:36.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\Manager\\ApiService.cs",
+              "RelativeDocumentMoniker": "WPFTRAIN4\\Manager\\ApiService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\Manager\\ApiService.cs",
+              "RelativeToolTip": "WPFTRAIN4\\Manager\\ApiService.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T20:24:43.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StructurePage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\StructurePage.xaml",
+              "RelativeDocumentMoniker": "WPFTRAIN4\\MyPages\\StructurePage.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u043E\u043B\u0430\u0439\\source\\repos\\WPFTRAIN4\\WPFTRAIN4\\MyPages\\StructurePage.xaml",
+              "RelativeToolTip": "WPFTRAIN4\\MyPages\\StructurePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-05T16:02:40.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
